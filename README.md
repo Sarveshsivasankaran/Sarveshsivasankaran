@@ -22,6 +22,10 @@
     <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 
+  <a href="https://solo-p-leveller-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+
 </div>
 
 <hr></hr>
