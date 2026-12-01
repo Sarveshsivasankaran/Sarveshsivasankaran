@@ -129,7 +129,7 @@ const sarvesh = {
 | 🥇 Achievement | 📊 Highlight |
 | :--- | :--- |
 | 🤖 **TCS AI Immersion Hackathon** | 🏆 **Rank 5 / 603 Participants** |
-| 💡 **Smart India Hackathon 2025** | 🥇 **Winner – Internal Hackathon, Rajalakshmi Engineering College** |
+| 💡 **Smart India Hackathon 2025,2026** | 🥇 **Winner – Internal Hackathon, Rajalakshmi Engineering College** |
 | 🧑‍⚕️ **Acentra Health Build To Care Hackathon 2026** | 🏆 **Top 34 Teams amon 650+ Teams** |
 | 🌱 **TIFA World Record** | **300 Saplings** · Anna University |
 | 🚩 **root@localhost CTF** | **Top 35** |
