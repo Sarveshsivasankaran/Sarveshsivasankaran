@@ -141,6 +141,19 @@ const sarvesh = {
 
 <hr></hr>
 
+## Leetcode Progress
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcode-stats-six.vercel.app/Sarvesh_Sivasankaran?theme=dark">
+    <img src="https://leetcode-stats-six.vercel.app/Sarvesh_Sivasankaran?theme=dark">
+  </picture>
+
+  [![LeetCode submissions](https://leetcode-stats-six.vercel.app/Sarvesh_Sivasankaran/graph?theme=dark)](https://github.com/Sarvesh_Sivasankaran/leetcode-stats)
+</div>
+
+<hr></hr>
+
 ## 📈 Rank Progress
 
 <p align="center">
