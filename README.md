@@ -111,18 +111,19 @@ const sarvesh = {
 
 | 🔥 Project | 🛠️ Stack | 📌 Impact |
 | :--- | :--- | :--- |
+| 📱 [**PhoneMon – JARVIS Local AI**](https://github.com/Sarveshsivasankaran/PhoneMon) | Kotlin · .NET 10 · Llama.cpp · Qwen · LFM2.5-VL · Vosk · CameraX · ADB | Open-source project transforming old Android phones into intelligent desk panels with offline AI assistants, voice and vision capabilities, PC monitoring and desktop automation. |
 | 🤖 [**SAR-V**](YOUR_SARV_REPO_LINK) | Edge AI · YOLO · Q6A · LiDAR · LoRa | Multi-terrain autonomous disaster-response system |
-| 🧑‍⚕️ [**ClaimShield_Nexus**](https://github.com/Sarveshsivasankaran/ClaimShield_Nexus.git) | AI . ElasticSearch . React . Cytoscape.js . Tailwind . FastAPI | Evidence-connected healthcare FWA investigation intelligence. |
-| ©️ [**CacheFusion**](https://github.com/Sarveshsivasankaran/CacheFusion.git) | Java . HTML . CSS | Adaptive Hybrid Java Cache with Live React Dashboard |
+| 🧑‍⚕️ [**ClaimShield Nexus**](https://github.com/Sarveshsivasankaran/ClaimShield_Nexus) | AI · Elasticsearch · React · Cytoscape.js · Tailwind · FastAPI | Evidence-connected healthcare FWA investigation intelligence |
+| ©️ [**CacheFusion**](https://github.com/Sarveshsivasankaran/CacheFusion) | Java · HTML · CSS | Adaptive Hybrid Java Cache with Live React Dashboard |
 | ⚡ [**Visualec**](https://github.com/Sarveshsivasankaran/Visualec) | ESP32-S3 · AI Vision · IoT | Smart occupancy-based energy management |
 | 📚 [**Notezilla AI**](https://github.com/Sarveshsivasankaran/Students-Notes-Manager---Notezilla) | Node.js · Supabase · Gemini · Socket.IO | AI-powered academic notes, study tools & personalized DSA learning |
 | 🌊 [**Smart Buoy Network**](https://github.com/Sarveshsivasankaran/Smart_Buoy) | ESP8266 · Sensors · Supabase · React | Low-cost real-time ocean & coastal disaster monitoring |
-| 🆘 [**Disaster Management System-Sentinel**](https://github.com/Sarveshsivasankaran/Disaster-Management-System) | Flutter · Supabase · ML · IoT | SOS broadcasting, risk prediction & evacuation assistance |
+| 🆘 [**Disaster Management System – Sentinel**](https://github.com/Sarveshsivasankaran/Disaster-Management-System) | Flutter · Supabase · ML · IoT | SOS broadcasting, risk prediction & evacuation assistance |
 | 🕷️ [**WebCrawler**](https://github.com/Sarveshsivasankaran/Web-Crawler) | Flask · Gemini · Supabase | AI web summarization & entity extraction |
 | 🚌 [**Azure Bus Tracker**](YOUR_BUS_TRACKER_REPO_LINK) | Azure · APIs · Maps | Live tracking, routes & ETA prediction |
 | 💧 [**Water Quality AI**](https://github.com/Sarveshsivasankaran/Water-Quality-monitoring-ML-model) | Python · Random Forest · Pandas | ML-based water quality risk prediction |
 
-<hr></hr>
+<hr>
 
 ## 🏆 Achievements & Certifications
 
