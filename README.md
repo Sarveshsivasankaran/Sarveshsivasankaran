@@ -124,7 +124,6 @@ const sarvesh = {
 | 🌊 [**Smart Buoy Network**](https://github.com/Sarveshsivasankaran/Smart_Buoy) | ESP8266 · Sensors · Supabase · React | Low-cost real-time ocean & coastal disaster monitoring |
 | 🆘 [**Disaster Management System – Sentinel**](https://github.com/Sarveshsivasankaran/Disaster-Management-System) | Flutter · Supabase · ML · IoT | SOS broadcasting, risk prediction & evacuation assistance |
 | 🕷️ [**WebCrawler**](https://github.com/Sarveshsivasankaran/Web-Crawler) | Flask · Gemini · Supabase | AI web summarization & entity extraction |
-| 🚌 [**Azure Bus Tracker**](YOUR_BUS_TRACKER_REPO_LINK) | Azure · APIs · Maps | Live tracking, routes & ETA prediction |
 | 💧 [**Water Quality AI**](https://github.com/Sarveshsivasankaran/Water-Quality-monitoring-ML-model) | Python · Random Forest · Pandas | ML-based water quality risk prediction |
 
 <hr>
@@ -135,7 +134,7 @@ const sarvesh = {
 | :--- | :--- |
 | 🤖 **TCS AI Immersion Hackathon** | 🏆 **Rank 5 / 603 Participants** |
 | 💡 **Smart India Hackathon 2025,2026** | 🥇 **Winner – Internal Hackathon, Rajalakshmi Engineering College** |
-| 🧑‍⚕️ **Acentra Health Build To Care Hackathon 2026** | 🏆 **Top 34 Teams amon 650+ Teams** |
+| 🧑‍⚕️ **Acentra Health Build To Care Hackathon 2026** | 🏆 **Top 34 Teams among 650+ Teams** |
 | 🌱 **TIFA World Record** | **300 Saplings** · Anna University |
 | 🚩 **root@localhost CTF** | **Top 35** |
 | 🤖 **SP Robotics – Advanced Robotics** | 🥇 **Master Certificate · Gold** |
